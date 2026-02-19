@@ -7,7 +7,7 @@
       "standards",
       "Help Scout"
     ],
-    "type": "library",
+    "type": "phpcodesniffer-standard",
     "license": "MIT",
     "authors": [
         {
